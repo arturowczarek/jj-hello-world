@@ -4,3 +4,11 @@
 fn main() {
     println!("Hello, world!");
 }
+
+fn print_hello() {
+    println!("Hello, world!");
+}
+
+fn print_goodbye() {
+    println!("Goodbye, world!");
+}
